@@ -86,9 +86,7 @@ a:visited {
 }
 
 blockquote {
-  margin: 20px 0;
-  padding-left: 18px;
-  border-left: 3px solid #5a564e;
+  margin: 20px 30px;
   font-style: italic;
   color: #d8d2c4;
 }
@@ -118,6 +116,10 @@ blockquote {
 
 .compare div {
   flex: 1;
+}
+
+.compare blockquote {
+  margin: 10px 0;
 }
 
 .compare .year {
