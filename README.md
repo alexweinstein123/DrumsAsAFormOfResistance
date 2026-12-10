@@ -11,13 +11,12 @@ A site about how the drum went from being banned in colonial South Carolina to b
 - `recordings.html` all the recordings in one place
 - `things-i-had-wrong.html`, `sources.html`
 - `style.css`
-- `audio/` my recordings (mp3)
+- `audio/` my recordings (mp3, recorded on my phone)
 
 ## Audio files
 
 The pages look for these in `audio/`
 
-- intro.mp3
 - 01-body-percussion.mp3
 - 02-congo-square.mp3
 - 03-tresillo.mp3
